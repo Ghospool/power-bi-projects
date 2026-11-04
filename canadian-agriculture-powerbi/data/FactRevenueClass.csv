@@ -1,0 +1,43 @@
+Region,RevenueClass,RevenueClassOrder,IsLargeFarm,Farms
+Alberta,"$25,000 to $49,999",1,0,3500
+Alberta,"$50,000 to $99,999",2,0,3938
+Alberta,"$100,000 to $249,999",3,0,6295
+Alberta,"$250,000 to $499,999",4,0,3958
+Alberta,"$500,000 to $999,999",5,1,2822
+Alberta,"$1,000,000 and over",6,1,4036
+Atlantic provinces,"$25,000 to $49,999",1,0,413
+Atlantic provinces,"$50,000 to $99,999",2,0,505
+Atlantic provinces,"$100,000 to $249,999",3,0,524
+Atlantic provinces,"$250,000 to $499,999",4,0,396
+Atlantic provinces,"$500,000 to $999,999",5,1,411
+Atlantic provinces,"$1,000,000 and over",6,1,537
+British Columbia,"$25,000 to $49,999",1,0,861
+British Columbia,"$50,000 to $99,999",2,0,1406
+British Columbia,"$100,000 to $249,999",3,0,1046
+British Columbia,"$250,000 to $499,999",4,0,770
+British Columbia,"$500,000 to $999,999",5,1,448
+British Columbia,"$1,000,000 and over",6,1,897
+Manitoba,"$25,000 to $49,999",1,0,826
+Manitoba,"$50,000 to $99,999",2,0,1174
+Manitoba,"$100,000 to $249,999",3,0,1963
+Manitoba,"$250,000 to $499,999",4,0,1483
+Manitoba,"$500,000 to $999,999",5,1,1530
+Manitoba,"$1,000,000 and over",6,1,2036
+Ontario,"$25,000 to $49,999",1,0,3702
+Ontario,"$50,000 to $99,999",2,0,5636
+Ontario,"$100,000 to $249,999",3,0,5444
+Ontario,"$250,000 to $499,999",4,0,4409
+Ontario,"$500,000 to $999,999",5,1,3449
+Ontario,"$1,000,000 and over",6,1,3806
+Quebec,"$25,000 to $49,999",1,0,1789
+Quebec,"$50,000 to $99,999",2,0,2417
+Quebec,"$100,000 to $249,999",3,0,4073
+Quebec,"$250,000 to $499,999",4,0,3130
+Quebec,"$500,000 to $999,999",5,1,3123
+Quebec,"$1,000,000 and over",6,1,2789
+Saskatchewan,"$25,000 to $49,999",1,0,1873
+Saskatchewan,"$50,000 to $99,999",2,0,3074
+Saskatchewan,"$100,000 to $249,999",3,0,5017
+Saskatchewan,"$250,000 to $499,999",4,0,3844
+Saskatchewan,"$500,000 to $999,999",5,1,4116
+Saskatchewan,"$1,000,000 and over",6,1,4566

@@ -1,0 +1,111 @@
+Province,FarmType,FarmGroup,Farms
+British Columbia,Oilseed & grain,Grain & oilseed,419
+British Columbia,Vegetable & melon,Horticulture,1077
+British Columbia,Fruit & tree nut,Horticulture,3036
+British Columbia,Greenhouse & nursery,Horticulture,1167
+British Columbia,Other crop,Other,3021
+British Columbia,Beef cattle,Other,2284
+British Columbia,Dairy,Supply-managed,492
+British Columbia,Hog & pig,Other,93
+British Columbia,Poultry & egg,Supply-managed,1266
+British Columbia,Sheep & goat,Other,636
+British Columbia,Other animal,Other,2350
+Alberta,Oilseed & grain,Grain & oilseed,13942
+Alberta,Vegetable & melon,Horticulture,287
+Alberta,Fruit & tree nut,Horticulture,123
+Alberta,Greenhouse & nursery,Horticulture,421
+Alberta,Other crop,Other,6555
+Alberta,Beef cattle,Other,14601
+Alberta,Dairy,Supply-managed,393
+Alberta,Hog & pig,Other,136
+Alberta,Poultry & egg,Supply-managed,400
+Alberta,Sheep & goat,Other,473
+Alberta,Other animal,Other,4174
+Saskatchewan,Oilseed & grain,Grain & oilseed,20438
+Saskatchewan,Vegetable & melon,Horticulture,104
+Saskatchewan,Fruit & tree nut,Horticulture,79
+Saskatchewan,Greenhouse & nursery,Horticulture,123
+Saskatchewan,Other crop,Other,3764
+Saskatchewan,Beef cattle,Other,7610
+Saskatchewan,Dairy,Supply-managed,122
+Saskatchewan,Hog & pig,Other,50
+Saskatchewan,Poultry & egg,Supply-managed,145
+Saskatchewan,Sheep & goat,Other,205
+Saskatchewan,Other animal,Other,1488
+Manitoba,Oilseed & grain,Grain & oilseed,6749
+Manitoba,Vegetable & melon,Horticulture,184
+Manitoba,Fruit & tree nut,Horticulture,66
+Manitoba,Greenhouse & nursery,Horticulture,137
+Manitoba,Other crop,Other,1898
+Manitoba,Beef cattle,Other,3574
+Manitoba,Dairy,Supply-managed,238
+Manitoba,Hog & pig,Other,245
+Manitoba,Poultry & egg,Supply-managed,263
+Manitoba,Sheep & goat,Other,174
+Manitoba,Other animal,Other,1015
+Ontario,Oilseed & grain,Grain & oilseed,18194
+Ontario,Vegetable & melon,Horticulture,1562
+Ontario,Fruit & tree nut,Horticulture,1211
+Ontario,Greenhouse & nursery,Horticulture,1672
+Ontario,Other crop,Other,5418
+Ontario,Beef cattle,Other,7986
+Ontario,Dairy,Supply-managed,3188
+Ontario,Hog & pig,Other,1189
+Ontario,Poultry & egg,Supply-managed,2061
+Ontario,Sheep & goat,Other,1309
+Ontario,Other animal,Other,4556
+Quebec,Oilseed & grain,Grain & oilseed,5160
+Quebec,Vegetable & melon,Horticulture,1233
+Quebec,Fruit & tree nut,Horticulture,1470
+Quebec,Greenhouse & nursery,Horticulture,1192
+Quebec,Other crop,Other,8902
+Quebec,Beef cattle,Other,2395
+Quebec,Dairy,Supply-managed,4422
+Quebec,Hog & pig,Other,1276
+Quebec,Poultry & egg,Supply-managed,913
+Quebec,Sheep & goat,Other,628
+Quebec,Other animal,Other,1789
+New Brunswick,Oilseed & grain,Grain & oilseed,43
+New Brunswick,Vegetable & melon,Horticulture,189
+New Brunswick,Fruit & tree nut,Horticulture,319
+New Brunswick,Greenhouse & nursery,Horticulture,134
+New Brunswick,Other crop,Other,426
+New Brunswick,Beef cattle,Other,344
+New Brunswick,Dairy,Supply-managed,162
+New Brunswick,Hog & pig,Other,9
+New Brunswick,Poultry & egg,Supply-managed,53
+New Brunswick,Sheep & goat,Other,33
+New Brunswick,Other animal,Other,139
+Nova Scotia,Oilseed & grain,Grain & oilseed,53
+Nova Scotia,Vegetable & melon,Horticulture,141
+Nova Scotia,Fruit & tree nut,Horticulture,619
+Nova Scotia,Greenhouse & nursery,Horticulture,318
+Nova Scotia,Other crop,Other,365
+Nova Scotia,Beef cattle,Other,526
+Nova Scotia,Dairy,Supply-managed,202
+Nova Scotia,Hog & pig,Other,10
+Nova Scotia,Poultry & egg,Supply-managed,154
+Nova Scotia,Sheep & goat,Other,72
+Nova Scotia,Other animal,Other,281
+Prince Edward Island,Oilseed & grain,Grain & oilseed,136
+Prince Edward Island,Vegetable & melon,Horticulture,218
+Prince Edward Island,Fruit & tree nut,Horticulture,148
+Prince Edward Island,Greenhouse & nursery,Horticulture,36
+Prince Edward Island,Other crop,Other,116
+Prince Edward Island,Beef cattle,Other,269
+Prince Edward Island,Dairy,Supply-managed,157
+Prince Edward Island,Hog & pig,Other,7
+Prince Edward Island,Poultry & egg,Supply-managed,22
+Prince Edward Island,Sheep & goat,Other,24
+Prince Edward Island,Other animal,Other,62
+Newfoundland and Labrador,Oilseed & grain,Grain & oilseed,1
+Newfoundland and Labrador,Vegetable & melon,Horticulture,81
+Newfoundland and Labrador,Fruit & tree nut,Horticulture,30
+Newfoundland and Labrador,Greenhouse & nursery,Horticulture,56
+Newfoundland and Labrador,Other crop,Other,45
+Newfoundland and Labrador,Beef cattle,Other,44
+Newfoundland and Labrador,Dairy,Supply-managed,27
+Newfoundland and Labrador,Hog & pig,Other,1
+Newfoundland and Labrador,Poultry & egg,Supply-managed,19
+Newfoundland and Labrador,Sheep & goat,Other,21
+Newfoundland and Labrador,Other animal,Other,19

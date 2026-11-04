@@ -1,0 +1,81 @@
+Province,Technology,FarmsReporting,IsPrecisionComposite
+British Columbia,Auto-steer,640,0
+British Columbia,GIS mapping,400,1
+British Columbia,Variable-rate application,1458,1
+British Columbia,Drones,303,0
+British Columbia,Soil sample test,2811,0
+British Columbia,Slow-release fertilizer,3182,0
+British Columbia,Robotic milkers,124,0
+British Columbia,Robotic greenhouse,41,0
+Alberta,Auto-steer,12922,0
+Alberta,GIS mapping,5028,1
+Alberta,Variable-rate application,6759,1
+Alberta,Drones,1748,0
+Alberta,Soil sample test,10339,0
+Alberta,Slow-release fertilizer,7986,0
+Alberta,Robotic milkers,177,0
+Alberta,Robotic greenhouse,32,0
+Saskatchewan,Auto-steer,16257,0
+Saskatchewan,GIS mapping,6047,1
+Saskatchewan,Variable-rate application,7477,1
+Saskatchewan,Drones,1783,0
+Saskatchewan,Soil sample test,9489,0
+Saskatchewan,Slow-release fertilizer,8287,0
+Saskatchewan,Robotic milkers,66,0
+Saskatchewan,Robotic greenhouse,,0
+Manitoba,Auto-steer,6025,0
+Manitoba,GIS mapping,2340,1
+Manitoba,Variable-rate application,2379,1
+Manitoba,Drones,719,0
+Manitoba,Soil sample test,5244,0
+Manitoba,Slow-release fertilizer,3571,0
+Manitoba,Robotic milkers,110,0
+Manitoba,Robotic greenhouse,6,0
+Ontario,Auto-steer,11074,0
+Ontario,GIS mapping,8567,1
+Ontario,Variable-rate application,8865,1
+Ontario,Drones,1605,0
+Ontario,Soil sample test,17607,0
+Ontario,Slow-release fertilizer,14741,0
+Ontario,Robotic milkers,715,0
+Ontario,Robotic greenhouse,133,0
+Quebec,Auto-steer,3419,0
+Quebec,GIS mapping,2164,1
+Quebec,Variable-rate application,2739,1
+Quebec,Drones,451,0
+Quebec,Soil sample test,13249,0
+Quebec,Slow-release fertilizer,5208,0
+Quebec,Robotic milkers,902,0
+Quebec,Robotic greenhouse,125,0
+New Brunswick,Auto-steer,156,0
+New Brunswick,GIS mapping,131,1
+New Brunswick,Variable-rate application,258,1
+New Brunswick,Drones,52,0
+New Brunswick,Soil sample test,485,0
+New Brunswick,Slow-release fertilizer,398,0
+New Brunswick,Robotic milkers,44,0
+New Brunswick,Robotic greenhouse,4,0
+Nova Scotia,Auto-steer,186,0
+Nova Scotia,GIS mapping,193,1
+Nova Scotia,Variable-rate application,338,1
+Nova Scotia,Drones,62,0
+Nova Scotia,Soil sample test,753,0
+Nova Scotia,Slow-release fertilizer,638,0
+Nova Scotia,Robotic milkers,38,0
+Nova Scotia,Robotic greenhouse,,0
+Prince Edward Island,Auto-steer,234,0
+Prince Edward Island,GIS mapping,169,1
+Prince Edward Island,Variable-rate application,249,1
+Prince Edward Island,Drones,49,0
+Prince Edward Island,Soil sample test,579,0
+Prince Edward Island,Slow-release fertilizer,380,0
+Prince Edward Island,Robotic milkers,11,0
+Prince Edward Island,Robotic greenhouse,,0
+Newfoundland and Labrador,Auto-steer,,0
+Newfoundland and Labrador,GIS mapping,19,1
+Newfoundland and Labrador,Variable-rate application,45,1
+Newfoundland and Labrador,Drones,9,0
+Newfoundland and Labrador,Soil sample test,131,0
+Newfoundland and Labrador,Slow-release fertilizer,93,0
+Newfoundland and Labrador,Robotic milkers,10,0
+Newfoundland and Labrador,Robotic greenhouse,0,0
