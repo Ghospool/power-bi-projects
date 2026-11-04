@@ -1,0 +1,13 @@
+# Power BI / Excel working files (kept in the private backup only)
+*.pbix
+*.xlsx
+~$*
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
