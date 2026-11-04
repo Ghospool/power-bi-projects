@@ -1,0 +1,64 @@
+// AI Career Ladder: DAX measures. Create a table named _Measures (Enter Data, one blank column) and add these.
+// Relationships: DimOccupation[OccupationKey] 1-* FactOccupation[OccupationKey]
+//                DimOccupation[OccupationKey] 1-* FactOccupationYear[OccupationKey]
+// FactTierYear, RegressionResults, BootstrapResults are standalone (no relationships).
+
+// ---------- Core
+Occupations in view = DISTINCTCOUNT ( FactOccupation[OccupationKey] )
+
+Entry Share Baseline =
+DIVIDE ( SUMX ( FactOccupation, FactOccupation[EntryShareBaseline] * FactOccupation[BaselineWeight] ),
+         SUM ( FactOccupation[BaselineWeight] ) )
+
+Entry Share Recent =
+DIVIDE ( SUMX ( FactOccupation, FactOccupation[EntryShareRecent] * FactOccupation[BaselineWeight] ),
+         SUM ( FactOccupation[BaselineWeight] ) )
+
+Entry Share Change (pts) =
+DIVIDE ( SUMX ( FactOccupation, FactOccupation[EntryShareChangePts] * FactOccupation[BaselineWeight] ),
+         SUM ( FactOccupation[BaselineWeight] ) )
+
+Avg Exposure =
+DIVIDE ( SUMX ( FactOccupation, FactOccupation[ObservedExposure] * FactOccupation[BaselineWeight] ),
+         SUM ( FactOccupation[BaselineWeight] ) )
+
+Avg Automation Share =
+DIVIDE ( SUMX ( FactOccupation, FactOccupation[AutomationShare] * FactOccupation[BaselineWeight] ),
+         SUM ( FactOccupation[BaselineWeight] ) )
+
+Avg Learning Share =
+DIVIDE ( SUMX ( FactOccupation, FactOccupation[LearningShare] * FactOccupation[BaselineWeight] ),
+         SUM ( FactOccupation[BaselineWeight] ) )
+
+// ---------- Headline cards
+Headline Gap (pts) =
+VAR most = CALCULATE ( [Entry Share Change (pts)], FactOccupation[ExposureTier] = "Most exposed" )
+VAR least = CALCULATE ( [Entry Share Change (pts)], FactOccupation[ExposureTier] = "Least exposed" )
+RETURN most - least
+
+Headline Text =
+"Most exposed occupations: " & FORMAT ( CALCULATE ( [Entry Share Change (pts)], FactOccupation[ExposureTier] = "Most exposed" ), "+0.00;-0.00" ) & " pts" &
+" vs least exposed: " & FORMAT ( CALCULATE ( [Entry Share Change (pts)], FactOccupation[ExposureTier] = "Least exposed" ), "+0.00;-0.00" ) & " pts"
+
+// ---------- Trend (use FactTierYear on a line chart: Axis = Year, Legend = ExposureTier, Values = Index)
+Tier Index = AVERAGE ( FactTierYear[IndexVsBaseline] )
+
+// ---------- Scatter helper: dot colour by sign of change
+Change Colour =
+SWITCH ( TRUE (), [Entry Share Change (pts)] < -0.5, "#9B2335", [Entry Share Change (pts)] > 0.5, "#2E7D6B", "#7A7A7A" )
+
+// ---------- Method page (RegressionResults)
+Coef Label =
+VAR c = SELECTEDVALUE ( RegressionResults[CoefPtsPerSD] )
+VAR t = SELECTEDVALUE ( RegressionResults[TStat] )
+RETURN IF ( ISBLANK ( c ), BLANK (), FORMAT ( c, "+0.00;-0.00" ) & " pts (t = " & FORMAT ( t, "0.0" ) & ")" )
+
+Wild Bootstrap p (exposure) =
+CALCULATE ( MAX ( BootstrapResults[wild_bootstrap_p] ), BootstrapResults[variable] = "observed_exposure" )
+
+Wild Bootstrap p (automation) =
+CALCULATE ( MAX ( BootstrapResults[wild_bootstrap_p] ), BootstrapResults[variable] = "automation_share" )
+
+// ---------- Data notes (use in a text box via a card)
+Sample Note =
+"Ages 22-25 share of employed 22-40. 2023-25 vs 2015-19. " & [Occupations in view] & " occupations in view."

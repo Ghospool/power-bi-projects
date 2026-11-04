@@ -1,0 +1,37 @@
+Year,ExposureTier,ExposureTierOrder,EntryShare,IndexVsBaseline
+2015,Least exposed,1,0.248,104.9025
+2015,Middle,2,0.1945,106.946
+2015,Most exposed,3,0.1916,104.4846
+2016,Least exposed,1,0.2413,102.0734
+2016,Middle,2,0.1834,100.869
+2016,Most exposed,3,0.1858,101.3431
+2017,Least exposed,1,0.2343,99.118
+2017,Middle,2,0.1805,99.2348
+2017,Most exposed,3,0.1831,99.8634
+2018,Least exposed,1,0.2321,98.1908
+2018,Middle,2,0.1763,96.9323
+2018,Most exposed,3,0.1837,100.1727
+2019,Least exposed,1,0.2263,95.7153
+2019,Middle,2,0.1746,96.018
+2019,Most exposed,3,0.1726,94.1361
+2020,Least exposed,1,0.2187,92.5151
+2020,Middle,2,0.1658,91.1428
+2020,Most exposed,3,0.1683,91.7534
+2021,Least exposed,1,0.2248,95.0903
+2021,Middle,2,0.1626,89.4273
+2021,Most exposed,3,0.1715,93.513
+2022,Least exposed,1,0.2179,92.1493
+2022,Middle,2,0.171,94.0093
+2022,Most exposed,3,0.1676,91.3736
+2023,Least exposed,1,0.2371,100.2693
+2023,Middle,2,0.1761,96.8456
+2023,Most exposed,3,0.1723,93.9446
+2024,Least exposed,1,0.2359,99.786
+2024,Middle,2,0.1707,93.875
+2024,Most exposed,3,0.1685,91.8882
+2025,Least exposed,1,0.2303,97.4192
+2025,Middle,2,0.1686,92.7166
+2025,Most exposed,3,0.1655,90.2271
+2026,Least exposed,1,0.2322,98.2354
+2026,Middle,2,0.1699,93.4312
+2026,Most exposed,3,0.1673,91.2174

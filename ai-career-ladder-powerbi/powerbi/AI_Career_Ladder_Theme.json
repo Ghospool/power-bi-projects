@@ -1,0 +1,84 @@
+{
+  "name": "AI Career Ladder",
+  "dataColors": [
+    "#0A2240",
+    "#8A6D1D",
+    "#4A6FA5",
+    "#C9A227",
+    "#7A7A7A",
+    "#2E7D6B",
+    "#9B2335",
+    "#A9B8D0"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1A1A1A",
+  "tableAccent": "#0A2240",
+  "good": "#2E7D6B",
+  "neutral": "#C9A227",
+  "bad": "#9B2335",
+  "maximum": "#0A2240",
+  "center": "#C9A227",
+  "minimum": "#F2F2F2",
+  "textClasses": {
+    "title": {
+      "fontFace": "Cambria",
+      "fontSize": 14,
+      "color": "#0A2240"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#0A2240"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 9,
+      "color": "#555555"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#0A2240"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": true
+          }
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F2F2F2"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

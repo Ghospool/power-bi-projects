@@ -1,0 +1,27 @@
+Specification,Variable,CoefPtsPerSD,SEPts,TStat,Occupations,Clusters,SpecOrder,CILow,CIHigh
+"1 baseline (22-25, 2015-19 vs 2023-25)",observed_exposure,-0.581,0.1792,-3.2431,183,21,0,-0.9322,-0.2299
+"1 baseline (22-25, 2015-19 vs 2023-25)",automation_share,-0.0064,0.3565,-0.018,183,21,1,-0.7051,0.6923
+1b + job zone control,observed_exposure,-0.5441,0.1809,-3.0083,183,21,2,-0.8987,-0.1896
+1b + job zone control,automation_share,0.1738,0.3474,0.5003,183,21,3,-0.5071,0.8546
+1c exposure only,observed_exposure,-0.58,0.1935,-2.9969,183,21,4,-0.9593,-0.2007
+1d automation only,automation_share,0.1431,0.3715,0.3851,189,21,5,-0.5852,0.8713
+1e unweighted,observed_exposure,-0.594,0.2428,-2.4462,183,21,6,-1.0699,-0.1181
+1e unweighted,automation_share,0.0364,0.298,0.1221,183,21,7,-0.5478,0.6206
+1f drop 5 largest occupations,observed_exposure,-0.5015,0.2146,-2.337,178,21,8,-0.9221,-0.0809
+1f drop 5 largest occupations,automation_share,0.0528,0.3399,0.1552,178,21,9,-0.6134,0.7189
+1g outcome winsorized 5/95,observed_exposure,-0.5758,0.176,-3.271,183,21,10,-0.9209,-0.2308
+1g outcome winsorized 5/95,automation_share,0.0291,0.3274,0.0888,183,21,11,-0.6127,0.6709
+2 entry age 22-24,observed_exposure,-0.5843,0.153,-3.8181,152,21,12,-0.8842,-0.2844
+2 entry age 22-24,automation_share,-0.1902,0.2562,-0.7425,152,21,13,-0.6923,0.3119
+2 entry age 22-27,observed_exposure,-0.3824,0.2413,-1.5849,183,21,14,-0.8553,0.0905
+2 entry age 22-27,automation_share,0.1196,0.5059,0.2364,183,21,15,-0.8719,1.1111
+3 recent = 2022-25,observed_exposure,-0.5422,0.176,-3.0805,183,21,16,-0.8872,-0.1972
+3 recent = 2022-25,automation_share,-0.097,0.3423,-0.2834,183,21,17,-0.768,0.5739
+3b recent = 2025 only,observed_exposure,-0.7346,0.3387,-2.1692,151,21,18,-1.3984,-0.0709
+3b recent = 2025 only,automation_share,-0.0411,0.4135,-0.0993,151,21,19,-0.8516,0.7695
+"3c baseline = 2015-19, recent = 2024-25",observed_exposure,-0.6133,0.1904,-3.2211,176,21,20,-0.9865,-0.2401
+"3c baseline = 2015-19, recent = 2024-25",automation_share,0.0335,0.3553,0.0943,176,21,21,-0.663,0.73
+4 PLACEBO 2015-16 vs 2018-19,observed_exposure,-0.1691,0.1314,-1.2867,161,21,22,-0.4267,0.0885
+4 PLACEBO 2015-16 vs 2018-19,automation_share,-0.2874,0.398,-0.7222,161,21,23,-1.0674,0.4926
+"5 outcome: change in unemployment rate, age 22-25",observed_exposure,0.1853,0.2801,0.6617,150,21,24,-0.3636,0.7343
+"5 outcome: change in unemployment rate, age 22-25",automation_share,0.0088,0.2157,0.0409,150,21,25,-0.4139,0.4316
