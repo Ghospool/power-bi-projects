@@ -1,0 +1,11 @@
+*.pbix
+*.pbip
+*.abf
+.pbi/
+~$*
+data/raw/
+data/processed/cps_clean.csv.gz
+*.dat
+__pycache__/
+.DS_Store
+Thumbs.db
