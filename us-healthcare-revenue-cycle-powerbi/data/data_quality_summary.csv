@@ -1,0 +1,13 @@
+check,value
+rows,83999
+adj_errors,10
+no_service_date,0
+no_post_date,0
+posted_before_service,688
+neg_ar,11742
+ar_reconcile_rows,22975
+avg_lag,12.758961416207336
+service_min,2019-12-16
+service_max,2020-07-26
+post_max,2020-08-12
+ar_reconcile_pct,0.27351516089477257
