@@ -2,7 +2,7 @@
 
 **Where AI does more of the work, fewer young workers are employed.** A Power BI report, Python analysis and written report testing whether AI exposure is associated with weaker entry-level employment in the US, 2015 to August 2026.
 
-> **Report:** [docs/AI_Career_Ladder_Report.pdf](docs/AI_Career_Ladder_Report.pdf) · **Walkthrough video:** `<ADD LINK HERE>`
+> **Report:** [docs/AI_Career_Ladder_Report.pdf](docs/AI_Career_Ladder_Report.pdf)
 
 ## The question
 
